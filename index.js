@@ -16,7 +16,7 @@ proxy.on('error', (err, req, res) => {
   }
 });
 
-const port = process.env.PORT || 8080;
+const port = 8080;
 const server = http.createServer((req, res) => {
   proxy.web(req, res);
 });
